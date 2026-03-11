@@ -3,6 +3,7 @@ import { getHealth } from '../controllers/health.controller';
 
 const router = Router();
 
-router.get('/health', getHealth);
+// GET /health
+router.get('/', getHealth);
 
 export default router;
